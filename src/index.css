@@ -1,0 +1,549 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+body {
+    background-color: #F0F0F0; /* Replace with your desired color (e.g., #FFFFFF, blue, etc.) */
+}
+
+.floating-container {
+    position: fixed; /* Fixes the container relative to the viewport */
+    bottom: 20px; /* Positions it 20px from the bottom */
+    right: 80px; /* Positions it 20px from the right */
+    z-index: 9999; /* Ensures it stays on top of other elements */
+}
+
+.floating-button {
+    display: block;
+    width: 200px;
+    height: 48px;
+    background-color: #0056a3;
+    color: white;
+    text-align: center;
+    line-height: 48px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+.solid-button {
+    height: 48px;
+    background-color: #0056a3;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.white-button {
+    height: 48px;
+    background-color: white;
+    color: #0056a3;
+    font-weight: bold;
+    border: solid 2px #0056a3;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.flex-100 {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.grid-16 {
+    display: grid;
+    width: 16%;
+    row-gap: 4px;
+}
+
+.status-div {
+    border: 1px solid #ccc;
+    margin: auto;
+    background-color: #d6d6d6;
+    border-radius: 8px;
+    height: 6px;
+    width: 100%;
+}
+
+.status-div-half-fill {
+    border: 1px solid #ccc;
+    margin: auto;
+    background: linear-gradient(to right, #0056a3 0%, #0056a3 80%, white 80%, white 100%);
+    border-radius: 8px;
+    height: 6px;
+    width: 100%;
+}
+
+.status-div-fill {
+    border: 1px solid #ccc;
+    margin: auto;
+    background-color: #0056a3;
+    border-radius: 8px;
+    height: 6px;
+    width: 100%;
+}
+
+.file-div-95-fill {
+    border: 1px solid #ccc;
+    margin: auto;
+    background: linear-gradient(to right, #0056a3 0%, #0056a3 95%, white 80%, white 100%);
+    border-radius: 8px;
+    height: 3px;
+    width: 100%;
+}
+
+.file-div-95-fill-hide {
+    border: 1px solid #ccc;
+    margin: auto;
+    background: linear-gradient(to right, #0056a3 0%, #0056a3 95%, white 80%, white 100%);
+    border-radius: 8px;
+    height: 3px;
+    width: 100%;
+    display: none;
+}
+
+.status-label {
+    text-align: center;
+    font-weight: bold;
+    font-size: 11px;
+    color: #707070;
+}
+
+.step-box {
+    padding: 25px 50px 25px 50px;
+    border: 1px solid #ccc;
+    max-width: 960px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.contact-details-box {
+    padding: 24px 24px 24px 24px;
+    border: 1px solid #ccc;
+    max-width: 896px;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.text-font-color {
+    color: #4e4e4e;
+}
+
+.form-container {
+    display: flex; /* Makes the child elements sit side by side */
+    gap: 20px; /* Adds space between the two groups */
+}
+
+.form-group {
+    display: flex; /* Aligns label and input within each group */
+    flex-direction: column; /* Stacks label above the input */
+    flex: 1; /* Ensures both groups take up equal space */
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #4e4e4e;
+}
+
+.input-textbox-style {
+    width: 100%;
+    height: 44px;
+    border-radius: 6px;
+    border: 1px solid #ccc; 
+}
+
+.multiline-button {
+    text-align: left;
+    width: 100%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    height: 102px;
+    border: 1px solid #bbbbbb;
+}
+
+.multiline-button-active {
+    text-align: left;
+    width: 100%;
+    padding: 20px;
+    background-color: #e2f0f8;
+    border-radius: 8px;
+    height: 102px;
+    border: 1px solid #bbbbbb;
+}
+
+.blue-div {
+    text-align: left;
+    width: 100%;
+    background-color: #e2f0f8;
+    border-radius: 8px;
+    border: 1px solid #bbbbbb;
+}
+
+.hover-border-box {
+    padding: 15px;
+    border: 2px solid transparent;
+    background-color: #f0f0f0;
+    transition: border-color 0.3s ease; /* Smooth transition for the border color */
+}
+
+.hover-border-box:hover {
+    /* Change the border to a solid color on hover */
+    border-color: #0056a3;
+}
+
+
+
+
+
+
+
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.checkbox {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.search, .select, input[type="date"] {
+    width: 100%;
+    padding: 24px;
+}
+
+.outline-btn {
+    margin: 16px 0;
+    border: 1px solid #1677ff;
+    background: #fff;
+    color: #1677ff;
+}
+
+.section-title {
+    margin-top: 32px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.tags {
+    margin-top: 8px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    margin: 4px;
+    border-radius: 12px;
+    background: #eee;
+}
+
+.tag.blue {
+    background: #0056a3;
+    color: white;
+}
+
+
+.services-container {
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.card {
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+    .card h4 {
+        margin-bottom: 12px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.add-btn {
+    margin-top: 16px;
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: 2px solid #0056a3;
+    background: #fff;
+    color: #0056a3;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #e6f4ff;
+}
+
+.other-card {
+    margin-top: 16px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.other-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.other-card input {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+    border-radius: 4px;
+    border: 1px solid #d9d9d9;
+}
+
+.close-btn {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    color: red;
+    cursor: pointer;
+}
+
+.dropzone {
+    border: 2px dashed #1a3a70;
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.dropzone.active {
+    background: #f0faff;
+}
+
+.icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.dropzone h4 {
+    margin-bottom: 6px;
+}
+
+.dropzone p {
+    font-size: 13px;
+    color: #666;
+}
+
+.primary-btn {
+    margin-top: 12px;
+    padding: 8px 16px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.template-link {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #1a3a70;
+    text-decoration: none;
+}
+
+.uploaded-title {
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.file-card {
+    background: white;
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px;
+}
+
+.file-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.file-icon {
+    font-size: 18px;
+}
+
+.preview {
+    font-size: 12px;
+    color: #1a3a70;
+    cursor: pointer;
+}
+
+.file-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.remove-btn {
+    background: #e11d48;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    margin-top: 24px;
+    width: 100%;
+    padding: 10px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.error {
+    margin-top: 10px;
+    color: #dc2626;
+    font-size: 13px;
+}
+
+.page {
+    max-width: 900px;
+    margin: auto;
+}
+
+
+.section {
+    background: #ffffff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+
+.section-header {
+    background: #005aa3;
+    color: #ffffff;
+    padding: 12px 16px;
+    font-weight: bold;
+    border-radius: 8px 8px 0 0;
+}
+
+
+.section-body {
+    padding: 16px;
+}
+
+
+.sub-section {
+    background: #f3f3f3;
+    padding: 14px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+
+.sub-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+
+    .field label {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 4px;
+    }
+
+
+    .field input,
+    .field textarea {
+        padding: 8px 10px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+
+.actions {
+    text-align: right;
+}
+
+
+    .actions button {
+        background: #005aa3;
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+
+        .actions button:hover {
+            background: #004a8a;
+        }
